@@ -1,0 +1,63 @@
+{
+    "##": "This file is a template. Fill the blanks and add or remove fields as necessary.",
+    "version": "2026.11.0",
+    "description": "An immersion toolkit for learning Languages through games and other visual media.",
+    "homepage": "https://github.com/bpwhelan/GameSentenceMiner",
+    "license": "GPL-3.0",
+    "notes": "",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/bpwhelan/GameSentenceMiner/releases/download/v2026.11.0/GameSentenceMiner-2026.11.0-win-unpacked.zip",
+            "hash": "sha256:c0f2db6eb760416e24f31ac970ae8f851cc8f19c847d2cd00d7be0218015f01f"
+        },
+        "32bit": {
+            "url": "",
+            "hash": ""
+        },
+        "arm64": {
+            "url": "",
+            "hash": ""
+        }
+    },
+    "pre_install": "",
+    "installer": {
+        "script": ""
+    },
+    "post_install": [
+        "",
+        ""
+    ],
+    "uninstaller": {
+        "script": ""
+    },
+    "bin": "",
+    "env_add_path": [
+        "",
+        ""
+    ],
+    "persist": [
+        "",
+        ""
+    ],
+    "checkver": {
+        "url": "",
+        "regex": ""
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": ""
+            },
+            "32bit": {
+                "url": ""
+            },
+            "arm64": {
+                "url": ""
+            }
+        },
+        "hash": {
+            "url": "",
+            "regex": ""
+        }
+    }
+}
